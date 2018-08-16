@@ -46,4 +46,7 @@
         <!--第二个圆环的颜色-->
         <attr name="secondRingprogressColor" format="color"></attr>
 
+        <!--第二个圆与最里层圆之间的距离-->
+        <attr name="ringMarginSize" format="dimension"></attr>
+
     </declare-styleable>
